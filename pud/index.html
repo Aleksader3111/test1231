@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PUD Transport</title>
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<a class="logo" onclick="location.reload()">
+<img src="https://i.imgur.com/rlLOvdZ.png" style="width:32px;height:32px;border-radius:6px;">
+<i class="fa-solid fa-truck-moving"></i>
+PUD Transport
+</a>
+
+<nav class="nav">
+<a href="#services">Usługi</a>
+<a href="#quote">Wycena</a>
+<a id="openContact"><i class="fa-solid fa-phone"></i> Kontakt</a>
+</nav>
+
+<a class="btn-call" href="tel:502432998">
+<i class="fa-solid fa-phone-volume"></i>
+Zadzwoń
+</a>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<img src="https://i.imgur.com/KAk1hb7.jpeg"
+style="width:180px;border-radius:12px;border:2px solid #f4c542;margin-bottom:15px;">
+
+<h1>Przeprowadzki bez stresu</h1>
+<p>Polska • Europa</p>
+
+</div>
+</section>
+
+<!-- WYCE NA -->
+<section id="quote" class="section">
+
+<div class="form-box premium-form">
+
+<h2 class="form-title">
+<i class="fa-solid fa-file-pen"></i>
+Wycena
+</h2>
+
+<form action="https://formsubmit.co/pud1@o2.pl" method="POST">
+
+<input type="text" name="name" placeholder="Imię i nazwisko" required>
+<input type="tel" name="phone" placeholder="Telefon" required>
+<textarea name="message" placeholder="Opis zlecenia" required></textarea>
+
+<button type="submit">Wyślij</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- USŁUGI -->
+<section id="services" class="section">
+<div class="section-block">
+
+<h2>Usługi</h2>
+
+<div class="grid">
+
+<div class="card" data-text="Kompleksowe przeprowadzki mieszkań – pakowanie, transport i zabezpieczenie mienia.">
+<i class="fa-solid fa-house"></i> Mieszkania
+</div>
+
+<div class="card" data-text="Przeprowadzki domów – pełna obsługa demontażu i transportu.">
+<i class="fa-solid fa-house-chimney"></i> Domy
+</div>
+
+<div class="card" data-text="Transport biur i firm – szybka relokacja bez przestojów.">
+<i class="fa-solid fa-building"></i> Biura
+</div>
+
+<div class="card" data-text="Transport mebli – bezpieczne przenoszenie i montaż.">
+<i class="fa-solid fa-couch"></i> Meble
+</div>
+
+<div class="card" data-text="Utylizacja rzeczy – wywóz i legalna likwidacja zbędnych przedmiotów.">
+<i class="fa-solid fa-recycle"></i> Utylizacja
+</div>
+
+<div class="card" data-text="Transport krajowy i zagraniczny – Polska i Europa 24/7.">
+<i class="fa-solid fa-truck"></i> Transport
+</div>
+
+</div>
+
+<div id="infoBox"></div>
+
+</div>
+</section>
+
+<!-- MAPA -->
+<section class="section">
+<h2 class="location-title">📍 Lokalizacja</h2>
+
+<iframe
+class="map"
+src="https://www.google.com/maps?q=11%20Listopada%2030/95,%20E%C5%82k,%20Poland&output=embed"
+loading="lazy">
+</iframe>
+</section>
+
+<footer>
+<span>© Firma transportowa PUD</span> Paweł Dwojakowski 2023
+</footer>
+
+<!-- MODAL -->
+<div id="contactModal" class="modal">
+
+<div class="modal-box">
+
+<h2>Kontakt</h2>
+
+<div class="contact-item">📞 502 432 998</div>
+<div class="contact-item">📧 pud1@o2.pl</div>
+<div class="contact-item">📍 11 Listopada 30/95, Ełk</div>
+
+<a class="modal-call" href="tel:502432998">Zadzwoń</a>
+
+<button id="closeContact">Zamknij</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
